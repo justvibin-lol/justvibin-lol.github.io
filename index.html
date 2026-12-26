@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <link rel="preload" as="fetch" href="/content.json" crossorigin="anonymous">
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="description" content="Сайты и приложения Гора. От тренажёра речи до ежедневника." />
+    <link
+      rel="preload"
+      as="image"
+      imagesrcset="/liquid-small.webp 660w, /liquid.webp 1320w"
+      imagesizes="(max-width:700px) 75vw, (max-width:1500px) 43vw, 650px"
+      fetchpriority="high"
+    />
+    <link rel="icon" href="/mark.svg" />
+    <title>JustVibin — Портфолио</title>
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('gor-theme') || 'dark'
+      } catch {}
+    </script>
+    <style>
+      body {
+        margin: 0;
+        background: #090a0e;
+      }
+      html[data-theme='light'] body {
+        background: #f5f6fa;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-BNIGDCEf.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-bx6_TU3m.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
